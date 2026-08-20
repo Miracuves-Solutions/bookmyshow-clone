@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxbookmyshow.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/bookmyshow-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/bookmyshow-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/bookmyshow-clone/#included)
 
 **MXBookMyShow** is a production-ready, white-label Bookmyshow clone: a complete on-demand service marketplace with user, pro, and admin panels — delivered with **100% source code ownership** in **6 working days**.
 
@@ -80,10 +80,10 @@ Custom on-demand platforms run $80k–$350k and 5–10 months. A proven white-la
 ## 📚 Resources
 
 - 📖 [Bookmyshow Clone — Full Solution Page](https://miracuves.com/bookmyshow-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does an On-Demand App Cost in 2026?](https://miracuves.com/bookmyshow-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Bookmyshow Clone Script in 2026](https://miracuves.com/bookmyshow-clone/blog/) features, pricing & launch guide
-- 🧠 [Multi-Category Marketplace Mechanics](https://miracuves.com/bookmyshow-clone/blog/) services taxonomy, take rates
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/bookmyshow-clone/facts/) every claim we make, verified
+- 💰 [How Much Does an On-Demand App Cost in 2026?](https://miracuves.com/bookmyshow-clone#features) pricing breakdown & what's included
+- 📝 [Best Bookmyshow Clone Script in 2026](https://miracuves.com/bookmyshow-clone#features) features, pricing & launch guide
+- 🧠 [Multi-Category Marketplace Mechanics](https://miracuves.com/bookmyshow-clone#features) services taxonomy, take rates
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/bookmyshow-clone#faq) every claim we make, verified
 
 ## 🏢 About Miracuves
 
